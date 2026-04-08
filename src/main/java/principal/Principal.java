@@ -16,11 +16,11 @@ public class Principal {
     public static void main(String args[]) {
         Restaurante restaurante = new Restaurante();
         int op = -1;
-        while (op != 0) {
+        do {
             op = Integer.parseInt(JOptionPane.showInputDialog(
                     "1 - Preencher Restaurante"
                     + "\n2 - Imprimir Restaurante"
-                    + "\n0 - Sair"));
+                    + "\n9 - Sair"));
             switch (op) {
                 case 1:
                     restaurante.leitura();
@@ -29,6 +29,6 @@ public class Principal {
                     restaurante.imprimir();
                     break;
             }
-        }
+        } while (op != 9);
     }
 }

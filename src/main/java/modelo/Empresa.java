@@ -3,7 +3,7 @@ package modelo;
 import javax.swing.JOptionPane;
 
 /**
- * Classe Empresa
+ * Classe Empresa.
  */
 public class Empresa {
 
@@ -15,14 +15,14 @@ public class Empresa {
     private String fone;
 
     /**
-     * cnostrutor sem argumentos
+     * cnostrutor sem argumentos.
      */
     public Empresa() {
         this("", "", "", "", "", "");
     }
 
     /**
-     * cnostrutor com argumentos
+     * cnostrutor com argumentos.
      *
      * @param nome String
      * @param endereco String
@@ -41,7 +41,7 @@ public class Empresa {
     }
 
     /**
-     * Modificador do nome
+     * Modificador do nome.
      *
      * @param nome String
      */
@@ -50,7 +50,7 @@ public class Empresa {
     }
 
     /**
-     * Modificador do endereco
+     * Modificador do endereco.
      *
      * @param endereco String
      */
@@ -59,7 +59,7 @@ public class Empresa {
     }
 
     /**
-     * Modificador da cidade
+     * Modificador da cidade.
      *
      * @param cidade String
      */
@@ -68,7 +68,7 @@ public class Empresa {
     }
 
     /**
-     * Modificador do estado
+     * Modificador do estado.
      *
      * @param estado String
      */
@@ -77,7 +77,7 @@ public class Empresa {
     }
 
     /**
-     * Modificador do cep
+     * Modificador do cep.
      *
      * @param cep String
      */
@@ -86,7 +86,7 @@ public class Empresa {
     }
 
     /**
-     * Modificador do fone
+     * Modificador do fone.
      *
      * @param fone String
      */
@@ -95,7 +95,7 @@ public class Empresa {
     }
 
     /**
-     * Recuperador do nome
+     * Recuperador do nome.
      *
      * @return String com o nome da Empresa
      */
@@ -104,7 +104,7 @@ public class Empresa {
     }
 
     /**
-     * Recuperador do endereco
+     * Recuperador do endereco.
      *
      * @return String com o endereco da Empresa
      */
@@ -113,7 +113,7 @@ public class Empresa {
     }
 
     /**
-     * Recuperador da cidade
+     * Recuperador da cidade.
      *
      * @return String com a cidade da Empresa
      */
@@ -122,7 +122,7 @@ public class Empresa {
     }
 
     /**
-     * Recuperador do estado
+     * Recuperador do estado.
      *
      * @return String com o estado da Empresa
      */
@@ -131,7 +131,7 @@ public class Empresa {
     }
 
     /**
-     * Recuperador do cep
+     * Recuperador do cep.
      *
      * @return String com o cep da Empresa
      */
@@ -140,7 +140,7 @@ public class Empresa {
     }
 
     /**
-     * Recuperador do fone
+     * Recuperador do fone.
      *
      * @return String com o telefone da Empresa
      */
@@ -149,7 +149,7 @@ public class Empresa {
     }
 
     /**
-     * Pede ao usuario os dados da empresa
+     * Pede ao usuario os dados da empresa.
      */
     public void leitura() {
         setNome(JOptionPane.showInputDialog("Nome:"));
@@ -161,14 +161,14 @@ public class Empresa {
     }
 
     /**
-     * Mostra na tela os dados da empresa
+     * Mostra na tela os dados da empresa.
      */
     public void imprimir() {
         JOptionPane.showMessageDialog(null, paraString());
     }
 
     /**
-     * Recuperador dos dados da empresa
+     * Recuperador dos dados da empresa.
      *
      * @return String
      */

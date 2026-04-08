@@ -3,7 +3,7 @@ package modelo;
 import javax.swing.JOptionPane;
 
 /**
- * Classe Restaurante
+ * Classe Restaurante.
  *
  * @see Empresa
  */
@@ -13,14 +13,14 @@ public class Restaurante extends Empresa {
     private double precoMedio;
 
     /**
-     * Construtor sem argumntos
+     * Construtor sem argumntos.
      */
     public Restaurante() {
         this("", "", "", "", "", "", "", 0);
     }
 
     /**
-     * Construtor com argumentos
+     * Construtor com argumentos.
      *
      * @param nome String
      * @param endereco String
@@ -38,7 +38,7 @@ public class Restaurante extends Empresa {
     }
 
     /**
-     * Modificador do tipoComida
+     * Modificador do tipo da comida.
      *
      * @param tipoComida String
      */
@@ -47,7 +47,7 @@ public class Restaurante extends Empresa {
     }
 
     /**
-     * Modificador do precoMedio
+     * Modificador do preco médio;
      *
      * @param precoMedio double
      */
@@ -56,7 +56,7 @@ public class Restaurante extends Empresa {
     }
 
     /**
-     * Recuperador do tipoComida
+     * Recuperador do tipo da comida.
      *
      * @return String com o Tipo de Comida do Restaurante
      */
@@ -65,7 +65,7 @@ public class Restaurante extends Empresa {
     }
 
     /**
-     * Recuperador do precoMedio
+     * Recuperador do preco médio.
      *
      * @return double com o Preco Medio dos pratos do Restaurante
      */
@@ -74,7 +74,7 @@ public class Restaurante extends Empresa {
     }
 
     /**
-     * Pede ao usuario os dados da empresa
+     * Pede ao usuario os dados da empresa.
      */
     @Override
     public void leitura() {
@@ -84,7 +84,7 @@ public class Restaurante extends Empresa {
     }
 
     /**
-     * Mostra na tela os dados da empresa
+     * Mostra na tela os dados da empresa.
      */
     @Override
     public void imprimir() {
@@ -92,7 +92,7 @@ public class Restaurante extends Empresa {
     }
 
     /**
-     * Recuperador dos dados da empresa
+     * Recuperador dos dados da empresa.
      *
      * @return String
      */
